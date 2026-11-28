@@ -40,3 +40,5 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+### Advent of Code inputs (do not commit) ###
+**/src/main/resources/input/
