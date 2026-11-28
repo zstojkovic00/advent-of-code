@@ -3,13 +3,9 @@ import org.junit.jupiter.api.Test
 import java.io.File
 
 /**
- * current position of the guard with ^
- * any obstructions - crates, desks, alchemical reactors, etc. - are shown as #
- *
- * Lab guards in 1518 follow a very strict patrol protocol which involves repeatedly following these steps:
- * - If there is something directly in front of you, turn right 90 degrees.
- * - Otherwise take a step forward
- * */
+ * Grid: '^' is the starting position, '#' is an obstacle.
+ * Movement: turn right when blocked, otherwise move one step forward.
+ */
 class Day6Test {
     companion object {
         val input = readInputString(test = true, 2024, 6)

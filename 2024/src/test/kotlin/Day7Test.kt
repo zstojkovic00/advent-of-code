@@ -2,8 +2,8 @@ import org.assertj.core.api.Assertions.assertThat
 import org.junit.jupiter.api.Test
 
 /**
- * Each line represents a single equation. The test value appears before the colon on each line;
- * It is your job to determine whether the remaining numbers can be combined with operators to produce the test value
+ * Line format: "target: n1 n2 n3 ..."
+ * Check if the numbers can be combined with operators to get the target.
  */
 
 class Day7Test {
