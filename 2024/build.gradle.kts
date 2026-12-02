@@ -1,5 +1,6 @@
 plugins {
     kotlin("jvm")
+    application
 }
 
 group = "com.zeljko"
@@ -21,4 +22,8 @@ tasks.test {
 }
 kotlin {
     jvmToolchain(21)
+}
+
+application {
+    mainClass.set(providers.gradleProperty("day").orElse("1").map { "zeljko.com.Day${it}Kt" })
 }

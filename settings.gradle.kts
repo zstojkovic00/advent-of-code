@@ -10,3 +10,4 @@ include("aoc-2025")
 project(":aoc-2025").projectDir = file("2025")
 
 include("utils")
+include("2026")
