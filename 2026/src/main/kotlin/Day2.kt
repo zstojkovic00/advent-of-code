@@ -3,15 +3,29 @@ package zeljko.com
 import readInputString
 
 fun main() {
-    val input = readInputString(true, 2026, 2)
+    val input = readInputString(false, 2026, 2)
     val result1 = findDistance(input)
     println(result1)
-    val result2 = findLongestDistance(input)
+    val result2 = findFurthestDistance(input)
+    println(result2)
 }
 
-fun findLongestDistance(input: String) : Int {
+fun findFurthestDistance(input: String): Int {
+    val priority: Map<String, Int> = mapOf(
+        "r" to 0,
+        "v" to 1,
+        "b" to 2,
+        "g" to 3,
+        "y" to 4,
+        "o" to 5
+    )
 
-    return 0
+    val instructions = input.split("")
+        .filter { it.isNotBlank() }
+        .sortedBy { priority[it] }
+        .joinToString("")
+
+    return findDistance(instructions)
 }
 
 fun findDistance(input: String): Int {
