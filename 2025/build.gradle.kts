@@ -24,5 +24,5 @@ kotlin {
     jvmToolchain(21)
 }
 application {
-    mainClass.set(providers.gradleProperty("day").orElse("1").map { "zeljko.com.Day${it}Kt" })
+    mainClass.set(providers.gradleProperty("day").orElse("1").map { "aoc2025.Day${it}Kt" })
 }

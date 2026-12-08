@@ -24,5 +24,5 @@ tasks.test {
 }
 
 application {
-    mainClass.set(providers.gradleProperty("day").orElse("1").map { "zeljko.com.Day${it}Kt" })
+    mainClass.set(providers.gradleProperty("day").orElse("1").map { "aoc2026.Day${it}Kt" })
 }

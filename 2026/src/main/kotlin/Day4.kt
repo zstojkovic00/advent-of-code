@@ -1,4 +1,4 @@
-package zeljko.com
+package aoc2026
 
 import readInputLines
 
